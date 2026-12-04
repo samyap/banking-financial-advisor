@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#f6f1e7">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
@@ -43,7 +43,7 @@ html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:"Inter","Noto Sans SC",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1200px,92%);margin:0 auto}
-.display{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:-.035em;line-height:.95;text-transform:lowercase}
+.display{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.05}
 .label{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);display:flex;align-items:center;gap:10px}
 .label::before{content:"";width:28px;height:2px;background:var(--orange)}
 .zh{font-family:'Noto Sans SC',sans-serif}
@@ -62,7 +62,7 @@ section{padding:110px 0;position:relative}
 header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
 header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(20,33,61,.08)}
 .nav{height:78px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Plus Jakarta Sans';font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
 .brand i{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-style:normal;font-size:1rem}
 .nav ul{display:flex;gap:34px;list-style:none;font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .nav ul a{position:relative}
@@ -73,7 +73,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 /* hero */
 .hero{min-height:100vh;padding-top:130px;display:flex;align-items:center;overflow:hidden}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(3rem,8.4vw,7.4rem);margin:22px 0 30px}
+.hero h1{font-size:clamp(2.6rem,6.6vw,5.8rem);margin:22px 0 30px}
 .hero h1 .ln{display:block;overflow:hidden}
 .hero h1 .ln span{display:block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
 .hero h1 .ln:nth-child(2) span{animation-delay:.12s}
@@ -93,18 +93,18 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 @keyframes bob{50%{transform:translateY(-12px)}}
 .badge{position:absolute;top:-2%;right:2%;width:128px;height:128px;animation:spin 18s linear infinite}
 .badge text{font-family:'Inter';font-size:10.5px;font-weight:600;letter-spacing:2.6px;fill:var(--ink);text-transform:uppercase}
-.badge-c{position:absolute;top:calc(-2% + 40px);right:calc(2% + 40px);width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-family:'Bricolage Grotesque';font-weight:800}
+.badge-c{position:absolute;top:calc(-2% + 40px);right:calc(2% + 40px);width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-family:'Plus Jakarta Sans';font-weight:800}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* marquee */
 .marquee{background:var(--ink);color:var(--cream);padding:24px 0;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -2%}
-.marquee .t{display:inline-flex;gap:46px;animation:mq 32s linear infinite;font-family:'Bricolage Grotesque';font-weight:700;font-size:1.6rem;text-transform:lowercase}
+.marquee .t{display:inline-flex;gap:46px;animation:mq 32s linear infinite;font-family:'Plus Jakarta Sans';font-weight:600;font-size:1.4rem}
 .marquee .t span::after{content:"✺";color:var(--orange);margin-left:46px}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* about */
 .about{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
-.big20{font-family:'Bricolage Grotesque';font-weight:800;font-size:clamp(9rem,22vw,17rem);line-height:.8;letter-spacing:-.06em;background:linear-gradient(180deg,var(--ink) 40%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.big20{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(9rem,22vw,17rem);line-height:.8;letter-spacing:-.06em;background:linear-gradient(180deg,var(--ink) 40%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
 .big20 small{display:block;font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase;-webkit-text-fill-color:var(--ink2);margin-top:18px;font-family:'Inter';font-weight:600}
 .about h2{font-size:clamp(2.2rem,4.6vw,3.8rem);margin:18px 0 22px}
 .about p{color:var(--ink2);font-size:1.05rem;margin-bottom:14px}
@@ -125,7 +125,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 .card .ic{width:54px;height:54px;border-radius:16px;background:var(--cream);display:grid;place-items:center;margin-bottom:26px;transition:background .35s}
 .card:hover .ic{background:var(--orange)}
 .card .ic svg{width:26px;height:26px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-family:'Bricolage Grotesque';font-size:1.35rem;letter-spacing:-.02em;line-height:1.15}
+.card h3{font-family:'Plus Jakarta Sans';font-size:1.35rem;letter-spacing:-.02em;line-height:1.15}
 .card .zh{font-size:.85rem;color:var(--orange);margin:4px 0 12px;font-weight:500}
 .card p{color:var(--ink2);font-size:.92rem;flex:1}
 .card .more{margin-top:18px;font-weight:600;font-size:.88rem;display:inline-flex;gap:8px;align-items:center}
@@ -136,13 +136,13 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 .why{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--ink)}
 .why div{padding:34px 26px 10px 0}
 .why div+div{padding-left:26px;border-left:1.5px solid rgba(20,33,61,.15)}
-.why .n{font-family:'Bricolage Grotesque';font-weight:800;font-size:3.4rem;color:var(--orange);line-height:1}
-.why h3{font-family:'Bricolage Grotesque';font-size:1.5rem;text-transform:lowercase;margin:14px 0 8px;letter-spacing:-.02em}
+.why .n{font-family:'Plus Jakarta Sans';font-weight:800;font-size:3.4rem;color:var(--orange);line-height:1}
+.why h3{font-family:'Plus Jakarta Sans';font-size:1.5rem;margin:14px 0 8px;letter-spacing:-.02em}
 .why p{color:var(--ink2);font-size:.95rem}
 
 /* orange band */
 .band{background:var(--orange);color:var(--ink);border-radius:48px;padding:90px 7%;overflow:hidden;position:relative}
-.band h2{font-size:clamp(2.8rem,7vw,6.2rem);max-width:900px}
+.band h2{font-size:clamp(2.4rem,5.6vw,4.8rem);max-width:900px}
 .band p{max-width:520px;font-size:1.1rem;margin:26px 0 34px;color:#3b1d00}
 .band .ring{position:absolute;right:-120px;top:-120px;width:460px;height:460px;border-radius:50%;border:70px solid rgba(255,255,255,.18);animation:spin 30s linear infinite}
 .band .ring2{position:absolute;right:120px;bottom:-160px;width:300px;height:300px;border-radius:50%;background:rgba(20,33,61,.08)}
@@ -150,13 +150,13 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:46px}
 .step{background:var(--white);border-radius:var(--r);padding:30px 26px}
-.step span{font-family:'Bricolage Grotesque';font-weight:800;font-size:.95rem;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:22px}
-.step h3{font-family:'Bricolage Grotesque';font-size:1.3rem;letter-spacing:-.02em;margin-bottom:6px;text-transform:lowercase}
+.step span{font-family:'Plus Jakarta Sans';font-weight:800;font-size:.95rem;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;margin-bottom:22px}
+.step h3{font-family:'Plus Jakarta Sans';font-size:1.3rem;letter-spacing:-.02em;margin-bottom:6px}
 .step p{color:var(--ink2);font-size:.92rem}
 
 /* contact */
 .contact{background:var(--ink);color:var(--cream);border-radius:48px 48px 0 0;padding:110px 0 40px;margin-top:40px}
-.contact h2{font-size:clamp(3rem,8vw,7rem);margin-bottom:30px}
+.contact h2{font-size:clamp(2.6rem,6.4vw,5.6rem);margin-bottom:30px}
 .contact h2 em{font-style:normal;color:var(--orange)}
 .contact .row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
 .contact p{color:rgba(246,241,231,.7);max-width:480px}
@@ -225,7 +225,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
     <div>
       <div class="label">Banking &amp; finance · Malaysia · 银行与理财顾问</div>
       <h1 class="display">
-        <span class="ln"><span>a trusted hand</span></span>
+        <span class="ln"><span>A trusted hand</span></span>
         <span class="ln"><span>for every</span></span>
         <span class="ln"><span><em>ringgit</em> decision</span></span>
       </h1>
@@ -249,8 +249,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="t">
-  <span>mortgage loan</span><span>sme loan</span><span>refinancing</span><span>hire purchase</span><span>fixed deposit</span><span>unit trust</span><span>prs</span><span>gold account</span>
-  <span>mortgage loan</span><span>sme loan</span><span>refinancing</span><span>hire purchase</span><span>fixed deposit</span><span>unit trust</span><span>prs</span><span>gold account</span>
+  <span>Mortgage Loan</span><span>SME Loan</span><span>Refinancing</span><span>Hire Purchase</span><span>Fixed Deposit</span><span>Unit Trust</span><span>PRS</span><span>Gold Account</span>
+  <span>Mortgage Loan</span><span>SME Loan</span><span>Refinancing</span><span>Hire Purchase</span><span>Fixed Deposit</span><span>Unit Trust</span><span>PRS</span><span>Gold Account</span>
 </div></div>
 
 <!-- ABOUT -->
@@ -259,7 +259,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
     <div class="big20 rv l">20<small>years in Malaysian banking · 20年银行经验</small></div>
     <div class="rv r">
       <div class="label">About us · 关于我们</div>
-      <h2 class="display">banking made simple, advice made personal</h2>
+      <h2 class="display">Banking made simple, advice made personal</h2>
       <p>With 20 years of experience in Malaysian banking and finance, we help individuals and business owners with loans, investment advice and everyday banking.</p>
       <p class="zh">凭借20年马来西亚银行与金融经验，我们为个人及企业主提供贷款、投资建议与日常银行服务。</p>
       <div class="quote">“We handle the complicated paperwork and bank negotiations for you.”</div>
@@ -273,7 +273,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
     <div class="svc-head">
       <div>
         <div class="label rv">Our services · 服务项目</div>
-        <h2 class="display rv" style="margin-top:16px">what we<br>can do for you</h2>
+        <h2 class="display rv" style="margin-top:16px">What we<br>can do for you</h2>
       </div>
       <div class="tabs rv" role="tablist">
         <button class="tab on" data-p="p1" role="tab">Loans &amp; Financing</button>
@@ -310,12 +310,12 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 <section id="why">
   <div class="wrap">
     <div class="label rv">Why choose us · 为何选择我们</div>
-    <h2 class="display rv" style="font-size:clamp(2.4rem,5.4vw,4.6rem);margin:16px 0 50px">four reasons<br>clients stay with us</h2>
+    <h2 class="display rv" style="font-size:clamp(2.4rem,5.4vw,4.6rem);margin:16px 0 50px">Four reasons<br>clients stay with us</h2>
     <div class="why">
-      <div class="rv"><div class="n">01</div><h3>experienced</h3><p>20 years in Malaysian banking and finance.</p></div>
-      <div class="rv"><div class="n">02</div><h3>ready to help</h3><p>We handle the paperwork and bank negotiations, so you don't have to.</p></div>
-      <div class="rv"><div class="n">03</div><h3>tailored advice</h3><p>Expert advice matched to your income, goals and situation.</p></div>
-      <div class="rv"><div class="n">04</div><h3>nationwide</h3><p>Serving clients across Malaysia, in English and 中文.</p></div>
+      <div class="rv"><div class="n">01</div><h3>Experienced</h3><p>20 years in Malaysian banking and finance.</p></div>
+      <div class="rv"><div class="n">02</div><h3>Ready to help</h3><p>We handle the paperwork and bank negotiations, so you don't have to.</p></div>
+      <div class="rv"><div class="n">03</div><h3>Tailored advice</h3><p>Expert advice matched to your income, goals and situation.</p></div>
+      <div class="rv"><div class="n">04</div><h3>Nationwide</h3><p>Serving clients across Malaysia, in English and 中文.</p></div>
     </div>
   </div>
 </section>
@@ -325,7 +325,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
   <div class="wrap">
     <div class="band rv">
       <div class="ring"></div><div class="ring2"></div>
-      <h2 class="display" style="position:relative">less paperwork.<br>more peace of mind.</h2>
+      <h2 class="display" style="position:relative">Less paperwork.<br>More peace of mind.</h2>
       <p style="position:relative">Tell us what you need: a house, a business loan, or a better plan for your savings. We'll explain your options in plain language.</p>
       <div class="ctas" style="position:relative"><a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink">Start your enquiry <span class="arr">↗</span></a><a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20start%20an%20enquiry" target="_blank" rel="noopener" class="btn btn-line">WhatsApp us</a></div>
     </div>
@@ -336,12 +336,12 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 <section>
   <div class="wrap">
     <div class="label rv">How it works · 流程</div>
-    <h2 class="display rv" style="font-size:clamp(2.4rem,5.4vw,4.6rem);margin-top:16px">four easy steps</h2>
+    <h2 class="display rv" style="font-size:clamp(2.4rem,5.4vw,4.6rem);margin-top:16px">Four easy steps</h2>
     <div class="steps">
-      <div class="step rv"><span>1</span><h3>tell us</h3><p>Fill in the short enquiry form with what you need.</p></div>
-      <div class="step rv"><span>2</span><h3>we review</h3><p>We look at your situation and explain the options that fit.</p></div>
-      <div class="step rv"><span>3</span><h3>we handle it</h3><p>We prepare documents and deal with the bank on your behalf.</p></div>
-      <div class="step rv"><span>4</span><h3>you decide</h3><p>You choose with clear information, with no pressure.</p></div>
+      <div class="step rv"><span>1</span><h3>Tell us</h3><p>Fill in the short enquiry form with what you need.</p></div>
+      <div class="step rv"><span>2</span><h3>We review</h3><p>We look at your situation and explain the options that fit.</p></div>
+      <div class="step rv"><span>3</span><h3>We handle it</h3><p>We prepare documents and deal with the bank on your behalf.</p></div>
+      <div class="step rv"><span>4</span><h3>You decide</h3><p>You choose with clear information, with no pressure.</p></div>
     </div>
   </div>
 </section>
@@ -351,7 +351,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 <footer class="contact" id="contact">
   <div class="wrap">
     <div class="label" style="color:rgba(246,241,231,.7)">Contact · 联系我们</div>
-    <h2 class="display rv" style="margin-top:16px">let's talk<br>about your <em>next step</em></h2>
+    <h2 class="display rv" style="margin-top:16px">Let's talk about<br>your <em>next step</em></h2>
     <div class="row">
       <p>Free, no-obligation consultation. WhatsApp us at <b style="color:var(--cream)">014-655 1155</b> or leave your details in the form. <span class="zh">免费咨询，无任何义务。</span></p>
       <div class="ctas"><a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener" class="btn btn-ink">WhatsApp 014-655 1155 <span class="arr">↗</span></a><a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-line" style="border-color:var(--cream);color:var(--cream)">Enquiry form</a></div>
