@@ -132,6 +132,12 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 .svc-card:hover{transform:translateY(-8px);background:var(--ink);color:var(--cream);box-shadow:0 30px 60px -30px rgba(20,33,61,.6)}
 .svc-card:hover::after{opacity:.16;transform:scale(1)}
 .svc-card.wide{grid-column:1/-1}
+.sc-img{margin:-34px -34px 26px;height:220px;background:radial-gradient(100% 90% at 50% 100%,#fff,var(--sand));display:flex;align-items:center;justify-content:center;overflow:hidden;transition:background .4s}
+.sc-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.svc-card:hover .sc-img img{transform:scale(1.06)}
+.svc-card.wide .sc-img{height:280px}
+.svc-card .sc-img + .sc-top + .stat{top:254px}
+.svc-card.wide .sc-img + .sc-top + .stat{top:314px}
 .sc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
 .svc-card .ic{width:64px;height:64px;border-radius:20px;background:var(--orange);display:grid;place-items:center;transition:transform .4s}
 .svc-card:hover .ic{transform:rotate(-8deg) scale(1.06)}
@@ -209,6 +215,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
   .svc-card{padding:26px;border-radius:26px}
   .svc-card h4{font-size:1.45rem}
   .stat{position:static;text-align:left;margin-bottom:12px}
+  .sc-img,.svc-card.wide .sc-img{margin:-26px -26px 22px;height:190px}
   .jump{top:80px;flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;margin-bottom:40px}
   .jump::-webkit-scrollbar{display:none}
   .jump a{padding:9px 14px;font-size:.84rem;white-space:nowrap;flex:none}
@@ -300,7 +307,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
       <div class="g-head rv"><span class="g-no">01</span><div><h3>Loans &amp; Financing <span class="zh">贷款与融资</span></h3><p>Fund your home, business or next big purchase, with the bank paperwork handled for you.</p></div></div>
       <div class="g-grid">
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/mortgage.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><span class="idx">01</span></div>
           <div class="stat"><b>35</b><span>years max tenure</span></div>
           <h4>Mortgage Loan</h4><div class="zh sz">房屋贷款</div>
@@ -309,7 +317,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Mortgage%20Loan" target="_blank" rel="noopener">WhatsApp us</a><a class="b-form" href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener">Enquiry form</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/sme-loan.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 13h18"/></svg></div><span class="idx">02</span></div>
           
           <h4>SME Loan</h4><div class="zh sz">中小企业贷款</div>
@@ -318,7 +327,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20SME%20Loan" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/refinancing.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></div><span class="idx">03</span></div>
           
           <h4>Refinancing</h4><div class="zh sz">再融资</div>
@@ -327,7 +337,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Refinancing" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/hire-purchase.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M7 11l2-4h6l2 4"/></svg></div><span class="idx">04</span></div>
           
           <h4>Hire Purchase</h4><div class="zh sz">分期付款</div>
@@ -343,7 +354,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
       <div class="g-head rv"><span class="g-no">02</span><div><h3>Accounts &amp; Deposits <span class="zh">户口与存款</span></h3><p>The right accounts for saving, spending and moving money, for you or your business.</p></div></div>
       <div class="g-grid">
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/savings.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M19 8c0-2-2-4-7-4S4 6 4 9c0 2 1 3 2 4v5h3v-2h4v2h3v-3c2-1 3-2 3-4h2V9z"/><circle cx="15" cy="9" r=".5"/></svg></div><span class="idx">05</span></div>
           
           <h4>Savings Account</h4><div class="zh sz">储蓄户口</div>
@@ -352,7 +364,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Savings%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/current-account.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><span class="idx">06</span></div>
           
           <h4>Current Account</h4><div class="zh sz">往来户口</div>
@@ -361,7 +374,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Current%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/foreign-currency.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><span class="idx">07</span></div>
           
           <h4>Foreign Currency Account</h4><div class="zh sz">外币户口</div>
@@ -370,7 +384,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Foreign%20Currency%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/fixed-deposit.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><span class="idx">08</span></div>
           <div class="stat"><b>1m–5y</b><span>deposit terms</span></div>
           <h4>Fixed Deposit</h4><div class="zh sz">定期存款</div>
@@ -386,7 +401,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
       <div class="g-head rv"><span class="g-no">03</span><div><h3>Investment &amp; Protection <span class="zh">投资与保障</span></h3><p>Grow your wealth, plan for retirement and protect your family.</p></div></div>
       <div class="g-grid">
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/gold.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l3-8h10l3 8z"/><path d="M8 10l2-5h4l2 5"/></svg></div><span class="idx">09</span></div>
           
           <h4>Gold Investment Account</h4><div class="zh sz">黄金投资户口</div>
@@ -395,7 +411,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Gold%20Investment%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/unit-trust.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg></div><span class="idx">10</span></div>
           
           <h4>Unit Trust Investment</h4><div class="zh sz">单位信托投资</div>
@@ -404,7 +421,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Unit%20Trust%20Investment" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/prs.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span class="idx">11</span></div>
           
           <h4>PRS</h4><div class="zh sz">私人退休计划</div>
@@ -413,7 +431,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
           <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20PRS" target="_blank" rel="noopener">WhatsApp us</a></div>
         </article>
 
-        <article class="svc-card rv">
+        <article class="svc-card rvNone">
+          <figure class="sc-img"><img src="assets/services/bancassurance.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><span class="idx">12</span></div>
           
           <h4>Bancassurance</h4><div class="zh sz">银行保险</div>
@@ -423,6 +442,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
         </article>
 
         <article class="svc-card rv wide">
+          <figure class="sc-img"><img src="assets/services/credit-card.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
           <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h2"/></svg></div><span class="idx">13</span></div>
           <div class="stat"><b>50</b><span>days interest-free</span></div>
           <h4>Credit Card</h4><div class="zh sz">信用卡</div>
