@@ -21,6 +21,7 @@
   "name":"Banking & Financial Advisor",
   "description":"Financial advisor with 20 years of experience in Malaysian banking: loans, investment advice and everyday banking.",
   "areaServed":"Malaysia",
+  "telephone":"+60146551155",
   "knowsLanguage":["en","zh"],
   "hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
     {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mortgage Loan"}},
@@ -167,6 +168,9 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 .foot .soc a:hover{color:var(--orange)}
 .disc-note{font-size:.78rem;color:rgba(246,241,231,.45);margin-top:18px;max-width:820px}
 
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform .3s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;fill:#fff}
 /* reveal */
 .rv{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
 .rv.l{transform:translateX(-60px)}.rv.r{transform:translateX(60px)}
@@ -209,7 +213,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
       <li><a href="#why">Why Us</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink" style="padding:11px 20px;font-size:.9rem">Free Consultation</a>
+    <a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20a%20free%20financial%20consultation" target="_blank" rel="noopener" class="btn btn-ink" style="padding:11px 20px;font-size:.9rem">WhatsApp Us</a>
     <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
   </div>
 </header>
@@ -229,7 +233,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
         <span class="zh">贷款、投资与日常银行业务，我们为您处理繁琐文件与银行沟通。</span></p>
       <div class="ctas">
         <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink">Get a free consultation <span class="arr">↗</span></a>
-        <a href="#services" class="btn btn-line">Explore services</a>
+        <a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20banking%20services" target="_blank" rel="noopener" class="btn btn-line">WhatsApp 014-655 1155</a>
       </div>
     </div>
     <div class="visual" aria-hidden="true">
@@ -280,24 +284,24 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
 
     <div class="panel on" id="p1">
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><h3>Mortgage Loan</h3><div class="zh">房屋贷款</div><p>Residential or commercial property financing with fixed or floating rates and tenures of up to 35 years.</p><a class="more" href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener">Enquire now</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 13h18"/></svg></div><h3>SME Loan</h3><div class="zh">中小企业贷款</div><p>Working capital, expansion or equipment funding, as a lump sum or revolving credit.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></div><h3>Refinancing</h3><div class="zh">再融资</div><p>Replace an existing loan for better terms, or cash out from your property equity.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M7 11l2-4h6l2 4"/></svg></div><h3>Hire Purchase</h3><div class="zh">分期付款</div><p>Financing for vehicles, machinery or heavy equipment, with fixed monthly payments.</p><a class="more" href="#contact">Talk to us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 13h18"/></svg></div><h3>SME Loan</h3><div class="zh">中小企业贷款</div><p>Working capital, expansion or equipment funding, as a lump sum or revolving credit.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20SME%20Loan" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></div><h3>Refinancing</h3><div class="zh">再融资</div><p>Replace an existing loan for better terms, or cash out from your property equity.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Refinancing" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M7 11l2-4h6l2 4"/></svg></div><h3>Hire Purchase</h3><div class="zh">分期付款</div><p>Financing for vehicles, machinery or heavy equipment, with fixed monthly payments.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Hire%20Purchase" target="_blank" rel="noopener">WhatsApp us</a></div>
     </div>
 
     <div class="panel" id="p2">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M19 8c0-2-2-4-7-4S4 6 4 9c0 2 1 3 2 4v5h3v-2h4v2h3v-3c2-1 3-2 3-4h2V9z"/><circle cx="15" cy="9" r=".5"/></svg></div><h3>Savings Account</h3><div class="zh">储蓄户口</div><p>A basic deposit account to keep your money safe while earning modest interest.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Current Account</h3><div class="zh">往来户口</div><p>A transactional account with chequebook, possible overdraft (subject to approval) and no daily transaction limits.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Foreign Currency Account</h3><div class="zh">外币户口</div><p>Hold major currencies such as USD, EUR and GBP, with cross-border transfers.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Fixed Deposit</h3><div class="zh">定期存款</div><p>Lock in your interest rate for terms from 1 month to 5 years.</p><a class="more" href="#contact">Talk to us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M19 8c0-2-2-4-7-4S4 6 4 9c0 2 1 3 2 4v5h3v-2h4v2h3v-3c2-1 3-2 3-4h2V9z"/><circle cx="15" cy="9" r=".5"/></svg></div><h3>Savings Account</h3><div class="zh">储蓄户口</div><p>A basic deposit account to keep your money safe while earning modest interest.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Savings%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Current Account</h3><div class="zh">往来户口</div><p>A transactional account with chequebook, possible overdraft (subject to approval) and no daily transaction limits.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Current%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Foreign Currency Account</h3><div class="zh">外币户口</div><p>Hold major currencies such as USD, EUR and GBP, with cross-border transfers.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Foreign%20Currency%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><h3>Fixed Deposit</h3><div class="zh">定期存款</div><p>Lock in your interest rate for terms from 1 month to 5 years.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Fixed%20Deposit" target="_blank" rel="noopener">WhatsApp us</a></div>
     </div>
 
     <div class="panel" id="p3">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l3-8h10l3 8z"/><path d="M8 10l2-5h4l2 5"/></svg></div><h3>Gold Investment Account</h3><div class="zh">黄金投资户口</div><p>Buy, sell and hold gold digitally at daily prices, with optional conversion to physical gold.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg></div><h3>Unit Trust Investment</h3><div class="zh">单位信托投资</div><p>Pooled, professionally managed funds. Units can be bought or sold on any business day.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M17 7H9.5a3 3 0 000 6h5a3 3 0 010 6H6"/></svg></div><h3>PRS</h3><div class="zh">私人退休计划</div><p>Private Retirement Scheme: voluntary retirement savings, from conservative to growth funds, with tax incentives.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Bancassurance</h3><div class="zh">银行保险</div><p>Life, medical and investment-linked insurance through the bank, with automatic premium deductions.</p><a class="more" href="#contact">Talk to us</a></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h2"/></svg></div><h3>Credit Card</h3><div class="zh">信用卡</div><p>Up to 50 days interest-free credit, with rewards plus dining and travel privileges.</p><a class="more" href="#contact">Talk to us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l3-8h10l3 8z"/><path d="M8 10l2-5h4l2 5"/></svg></div><h3>Gold Investment Account</h3><div class="zh">黄金投资户口</div><p>Buy, sell and hold gold digitally at daily prices, with optional conversion to physical gold.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Gold%20Investment%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg></div><h3>Unit Trust Investment</h3><div class="zh">单位信托投资</div><p>Pooled, professionally managed funds. Units can be bought or sold on any business day.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Unit%20Trust%20Investment" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M17 7H9.5a3 3 0 000 6h5a3 3 0 010 6H6"/></svg></div><h3>PRS</h3><div class="zh">私人退休计划</div><p>Private Retirement Scheme: voluntary retirement savings, from conservative to growth funds, with tax incentives.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20PRS" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Bancassurance</h3><div class="zh">银行保险</div><p>Life, medical and investment-linked insurance through the bank, with automatic premium deductions.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Bancassurance" target="_blank" rel="noopener">WhatsApp us</a></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h2"/></svg></div><h3>Credit Card</h3><div class="zh">信用卡</div><p>Up to 50 days interest-free credit, with rewards plus dining and travel privileges.</p><a class="more" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Credit%20Card" target="_blank" rel="noopener">WhatsApp us</a></div>
     </div>
   </div>
 </section>
@@ -323,7 +327,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
       <div class="ring"></div><div class="ring2"></div>
       <h2 class="display" style="position:relative">less paperwork.<br>more peace of mind.</h2>
       <p style="position:relative">Tell us what you need: a house, a business loan, or a better plan for your savings. We'll explain your options in plain language.</p>
-      <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink" style="position:relative">Start your enquiry <span class="arr">↗</span></a>
+      <div class="ctas" style="position:relative"><a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink">Start your enquiry <span class="arr">↗</span></a><a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20start%20an%20enquiry" target="_blank" rel="noopener" class="btn btn-line">WhatsApp us</a></div>
     </div>
   </div>
 </section>
@@ -349,8 +353,8 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
     <div class="label" style="color:rgba(246,241,231,.7)">Contact · 联系我们</div>
     <h2 class="display rv" style="margin-top:16px">let's talk<br>about your <em>next step</em></h2>
     <div class="row">
-      <p>Free, no-obligation consultation. Leave your details and we'll get back to you. <span class="zh">免费咨询，无任何义务。</span></p>
-      <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink">Book a consultation <span class="arr">↗</span></a>
+      <p>Free, no-obligation consultation. WhatsApp us at <b style="color:var(--cream)">014-655 1155</b> or leave your details in the form. <span class="zh">免费咨询，无任何义务。</span></p>
+      <div class="ctas"><a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener" class="btn btn-ink">WhatsApp 014-655 1155 <span class="arr">↗</span></a><a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-line" style="border-color:var(--cream);color:var(--cream)">Enquiry form</a></div>
     </div>
     <div class="foot">
       <div>© <span id="yr">2026</span> Banking &amp; Financial Advisor</div>
@@ -360,6 +364,7 @@ header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:
   </div>
 </footer>
 
+<a class="wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20services" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 <script>
 const hd=document.getElementById('hd'),menu=document.getElementById('menu');
 addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>30),{passive:true});
