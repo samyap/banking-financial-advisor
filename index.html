@@ -2,525 +2,327 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>if(/[?&]d=/.test(location.search))document.documentElement.classList.add("mz-wait")</script><style>.mz-wait body{opacity:0}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Banking &amp; Financial Advisor Malaysia | Mortgage, SME Loan, Refinancing | 银行与理财顾问</title>
-<meta name="description" content="20 years in Malaysian banking. Help with mortgage loans, SME loans, refinancing, hire purchase, fixed deposits, unit trusts, PRS and more. We handle the paperwork and bank negotiations for you.">
-<meta name="keywords" content="financial advisor Malaysia, mortgage loan Malaysia, SME loan, refinance house loan, hire purchase, unit trust, PRS, fixed deposit, 房贷 马来西亚, 理财顾问, pinjaman perumahan">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Banking &amp; Financial Advisor – 20 Years in Malaysian Banking">
-<meta property="og:description" content="Loans, investments and everyday banking, explained simply. We handle the paperwork for you.">
+<meta name="description" content="20 years in Malaysian banking. Mortgage, SME loan, refinancing, hire purchase, deposits, unit trust, PRS and more. We handle the paperwork and bank negotiations for you.">
+<meta property="og:title" content="Banking &amp; Financial Advisor Malaysia">
+<meta property="og:description" content="Loans, investments and everyday banking, explained simply. Free consultation on WhatsApp.">
 <meta property="og:image" content="assets/advisor.webp">
-<meta name="theme-color" content="#f6f1e7">
+<meta name="theme-color" content="#13233f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"FinancialService",
-  "name":"Banking & Financial Advisor",
-  "description":"Financial advisor with 20 years of experience in Malaysian banking: loans, investment advice and everyday banking.",
-  "areaServed":"Malaysia",
-  "telephone":"+60146551155",
-  "knowsLanguage":["en","zh"],
-  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Services","itemListElement":[
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Mortgage Loan"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"SME Loan"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Refinancing"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Hire Purchase"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Unit Trust Investment"}},
-    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Private Retirement Scheme (PRS)"}}
-  ]}
-}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
+/* Banking & Financial Advisor. Navy ink, ringgit green, a little gold; paper-white pages.
+   Motion: rising coins, kinetic headline, advisor zooms in and a vault ring opens onto "20 years", a growth line drawn by
+   scroll, the 13 services as a sideways track, a pinned 4-step plan, a liquid edge into the contact, a morphing blob. */
 :root{
-  --cream:#f6f1e7; --sand:#ece3d2; --ink:#14213d; --ink2:#3d4a66; --orange:#ff7a1a; --orange2:#ff9a4d; --white:#fffdf8;
-  --r:28px;
+  --navy:#13233f; --navy-2:#1c3156; --ink:#13233f; --ink-2:#4a5871; --paper:#fbfbf8; --mist:#eef1f4; --line:#dde2e8;
+  --green:#1f6b52; --green-2:#2b8a6a; --mint:#d9ebe2; --gold:#c8a24a; --gold-2:#e6c97a; --wa:#1fa855;
+  --display:"Newsreader","Noto Serif SC",Georgia,serif; --body:"Plus Jakarta Sans","Noto Sans SC",system-ui,sans-serif; --hh:74px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:clip}
-body{font-family:"Inter","Noto Sans SC",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1200px,92%);margin:0 auto}
-.display{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.05}
-.label{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);display:flex;align-items:center;gap:10px}
-.label::before{content:"";width:28px;height:2px;background:var(--orange)}
-.zh{font-family:'Noto Sans SC',sans-serif}
-section{padding:110px 0;position:relative}
+html{-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--body);color:var(--ink);background:var(--paper);overflow-x:clip}
+html:lang(zh) body{line-height:1.75}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;line-height:1.04;letter-spacing:-.015em}
+html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3,html:lang(zh) h4{font-weight:700;letter-spacing:.02em;line-height:1.22}
+p{max-width:60ch}
+.kt .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.kt .wi{display:inline-block;will-change:transform}
 
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;font-weight:600;transition:transform .3s,background .3s,color .3s}
-.btn-ink{background:var(--ink);color:var(--cream)}
-.btn-ink:hover{background:var(--orange);transform:translateY(-3px)}
-.btn-line{border:1.5px solid var(--ink)}
-.btn-line:hover{background:var(--ink);color:var(--cream);transform:translateY(-3px)}
-.btn .arr{width:26px;height:26px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff;font-size:.85rem;transition:transform .3s}
-.btn:hover .arr{transform:rotate(-45deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 var(--body);text-decoration:none;border:0;cursor:pointer;padding:16px 24px;border-radius:999px;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy)}.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.btn-ghost:hover{background:#fff;color:var(--navy)}
+.btn-green{background:var(--green);color:#fff}.btn-green:hover{background:var(--green-2)}
+.btn-line{color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}.btn-line:hover{background:var(--navy);color:#fff}
 
-/* nav */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
-header.s{background:rgba(246,241,231,.88);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(20,33,61,.08)}
-.nav{height:78px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:10px;font-family:'Plus Jakarta Sans';font-weight:800;font-size:1.15rem;letter-spacing:-.02em}
-.brand i{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-style:normal;font-size:1rem}
-.nav ul{display:flex;gap:34px;list-style:none;font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.nav ul a{position:relative}
-.nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--orange);transition:width .3s}
-.nav ul a:hover::after{width:100%}
-.burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--ink);cursor:pointer}
+header{position:fixed;left:0;right:0;top:var(--mzbar,0px);z-index:60;height:var(--hh);transition:background .3s,box-shadow .3s;color:#fff}
+header.solid{background:rgba(251,251,248,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line);color:var(--ink)}
+.nav{display:flex;align-items:center;gap:26px;height:100%}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;font-weight:700;font-size:16.5px}
+.brand i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:500 22px/1 var(--display);font-style:normal;background:var(--gold);color:var(--navy);flex:none}
+.brand span{line-height:1.15}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.7}
+.menu{display:flex;gap:24px;list-style:none;font-weight:500;font-size:15.5px}
+.menu a{text-decoration:none;opacity:.85}.menu a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;flex:none;border-radius:999px;padding:3px;background:rgba(255,255,255,.14)}
+header.solid .lang{background:var(--mist)}
+.lang button{font:600 13px/1 var(--body);border:0;background:none;color:inherit;opacity:.75;padding:8px 11px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.lang button.on{background:var(--gold);color:var(--navy);opacity:1}
+.nav .btn{padding:11px 18px;font-size:15px}
+.burger{display:none;border:0;background:none;color:inherit;font-size:26px;cursor:pointer}
 
-/* hero */
-.hero{min-height:100vh;padding-top:130px;display:flex;align-items:center;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(2.6rem,6.6vw,5.8rem);margin:22px 0 30px}
-.hero h1 .ln{display:block;overflow:hidden}
-.hero h1 .ln span{display:block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
-.hero h1 .ln:nth-child(2) span{animation-delay:.12s}
-.hero h1 .ln:nth-child(3) span{animation-delay:.24s}
-.hero h1 em{font-style:normal;color:var(--orange)}
-@keyframes rise{to{transform:none}}
-.hero p.lead{font-size:1.12rem;color:var(--ink2);max-width:520px;margin-bottom:34px}
-.hero p.lead .zh{display:block;font-size:.98rem;margin-top:6px}
-.ctas{display:flex;gap:14px;flex-wrap:wrap}
-.visual{position:relative;aspect-ratio:1/1}
-.disc{position:absolute;inset:6% 4% 10% 8%;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--orange2),var(--orange) 60%,#e85d00);animation:breathe 8s ease-in-out infinite}
-@keyframes breathe{50%{transform:scale(1.04) rotate(4deg)}}
-.visual img{position:absolute;left:-6%;bottom:8%;width:112%;filter:drop-shadow(0 30px 30px rgba(20,33,61,.28))}
-.chip{position:absolute;background:var(--white);border-radius:999px;padding:10px 16px;font-weight:600;font-size:.88rem;box-shadow:0 14px 30px -12px rgba(20,33,61,.3);display:flex;align-items:center;gap:8px;animation:bob 5s ease-in-out infinite}
-.chip b{width:10px;height:10px;border-radius:50%;background:var(--orange)}
-.c1{top:6%;left:0}.c2{top:30%;right:-4%;animation-delay:-1.6s}.c3{bottom:2%;right:12%;animation-delay:-3.2s}
-@keyframes bob{50%{transform:translateY(-12px)}}
-.badge{position:absolute;top:-2%;right:2%;width:128px;height:128px;animation:spin 18s linear infinite}
-.badge text{font-family:'Inter';font-size:10.5px;font-weight:600;letter-spacing:2.6px;fill:var(--ink);text-transform:uppercase}
-.badge-c{position:absolute;top:calc(-2% + 40px);right:calc(2% + 40px);width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--orange);display:grid;place-items:center;font-family:'Plus Jakarta Sans';font-weight:800}
-@keyframes spin{to{transform:rotate(360deg)}}
+/* 1. hero */
+.hero{position:relative;background:var(--navy);color:#fff;height:100svh;min-height:640px;overflow:hidden}
+#coins{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-in{position:relative;height:100%;width:min(1180px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding-top:calc(var(--hh) + var(--mzbar,0px))}
+.hero-copy{position:relative;z-index:3}
+.hero h1{font-size:clamp(48px,6.6vw,96px);margin-bottom:22px}
+.hero h1 em{font-style:italic;color:var(--gold-2)}
+.hero .lead{font-size:19px;color:#c9d3e3;margin-bottom:30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.visual{position:relative;z-index:2;aspect-ratio:1;width:min(100%,560px);justify-self:center}
+.visual svg.blob{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.visual svg.blob path{fill:var(--green)}
+.visual .adv{position:absolute;left:-4%;right:-4%;bottom:6%;width:108%;max-width:none;filter:drop-shadow(0 30px 30px rgba(0,0,0,.35))}
+.chip{position:absolute;z-index:3;background:#fff;color:var(--navy);font-weight:600;font-size:14px;padding:10px 15px;border-radius:999px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.chip b{width:9px;height:9px;border-radius:50%;background:var(--green)}
+.chip.c1{left:-4%;top:16%}.chip.c2{right:-2%;top:36%}.chip.c3{left:6%;bottom:6%}
+.yrs{position:absolute;z-index:3;right:4%;bottom:12%;width:112px;height:112px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;text-align:center;line-height:1}
+.yrs b{display:block;font:500 40px/1 var(--display)}.yrs small{font-weight:600;font-size:11.5px}
+.vault{position:absolute;inset:0;z-index:6;background:var(--paper);color:var(--ink);display:none;place-items:center;text-align:center;clip-path:circle(0% at 70% 55%);padding:0 20px}
+.fx .vault{display:grid}
+.vault .ring{position:absolute;left:70%;top:55%;width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 6px var(--gold);transform:translate(-50%,-50%)}
+.vault h2{font-size:clamp(56px,10vw,150px)}
+.vault p{margin:14px auto 0;color:var(--ink-2);font-size:19px}
 
-/* marquee */
-.marquee{background:var(--ink);color:var(--cream);padding:24px 0;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -2%}
-.marquee .t{display:inline-flex;gap:46px;animation:mq 32s linear infinite;font-family:'Plus Jakarta Sans';font-weight:600;font-size:1.4rem}
-.marquee .t span::after{content:"✺";color:var(--orange);margin-left:46px}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* 2. about: 20 years, a growth line drawn by scroll */
+.about{padding:120px 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.growth{position:relative;background:var(--mist);border-radius:28px;padding:34px 34px 26px}
+.growth .num{font:500 clamp(110px,14vw,190px)/.9 var(--display);color:var(--navy);letter-spacing:-.04em}
+.growth .num small{display:block;font:500 16px/1.3 var(--body);letter-spacing:0;color:var(--ink-2);margin-top:12px}
+.growth svg{display:block;width:100%;height:auto;margin-top:18px;overflow:visible}
+.about h2{font-size:clamp(38px,4.6vw,60px);margin-bottom:20px}
+.about p{margin-bottom:16px;color:var(--ink-2)}
+.quote{font:italic 500 24px/1.35 var(--display);border-left:3px solid var(--gold);padding-left:18px;margin-top:24px;color:var(--navy)}
 
-/* about */
-.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
-.big20{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(9rem,22vw,17rem);line-height:.8;letter-spacing:-.06em;background:linear-gradient(180deg,var(--ink) 40%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
-.big20 small{display:block;font-size:1.1rem;letter-spacing:.14em;text-transform:uppercase;-webkit-text-fill-color:var(--ink2);margin-top:18px;font-family:'Inter';font-weight:600}
-.about h2{font-size:clamp(2.2rem,4.6vw,3.8rem);margin:18px 0 22px}
-.about p{color:var(--ink2);font-size:1.05rem;margin-bottom:14px}
-.quote{margin-top:24px;padding:22px 26px;border-radius:20px;background:var(--white);border-left:4px solid var(--orange);font-weight:600}
+/* 3. services: sideways track */
+.svc{background:var(--navy);color:#fff;overflow:hidden}
+.svc-head{padding:100px 0 30px}
+.svc-head h2{font-size:clamp(38px,4.8vw,64px);color:#fff;margin-bottom:14px}
+.svc-head p{color:#c9d3e3}
+.groups{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.groups span{font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);color:#c9d3e3;transition:background .3s,color .3s}
+.groups span.on{background:var(--gold);color:var(--navy)}
+.swrap{padding-bottom:100px}
+.fx .swrap{height:calc(100svh - var(--hh) - var(--mzbar,0px));display:flex;flex-direction:column;justify-content:center;padding:0}
+.fx .svc-head{padding:0 0 26px}
+.strack{display:flex;gap:22px;padding:0 max(20px,calc((100vw - 1180px)/2));width:max-content}
+.no-fx .strack,.reduce .strack{width:auto;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+.card{flex:none;width:min(330px,78vw);background:#fff;color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;scroll-snap-align:start}
+.card .im{position:relative;aspect-ratio:16/10;background:var(--mist);overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover}
+.card .no{position:absolute;left:14px;top:14px;z-index:4;font:600 13px/1 var(--body);background:#fff;color:var(--navy);padding:6px 10px;border-radius:999px}
+.card .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:27px;margin-bottom:6px}
+.card .st{font-weight:700;color:var(--green);font-size:14px;margin-bottom:6px}
+.card p{font-size:15px;color:var(--ink-2);margin-bottom:12px}
+.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.card li{font-size:12.5px;font-weight:600;background:var(--mint);color:var(--green);padding:5px 10px;border-radius:999px}
+.card .go{margin-top:auto;align-self:flex-start;font-weight:600;font-size:14.5px;text-decoration:none;color:#fff;background:var(--green);padding:11px 16px;border-radius:999px}
+.sbar{width:min(1180px,100% - 40px);margin:34px auto 0;height:3px;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}
+.sbar i{display:block;height:100%;background:var(--gold);transform-origin:0 50%;transform:scaleX(0)}
+.no-fx .sbar,.reduce .sbar{display:none}
 
-/* services */
-.svc{padding-top:50px}
-.svc-top{max-width:820px;margin-bottom:34px}
-.svc-top h2{font-size:clamp(2.4rem,5.6vw,4.8rem);margin:16px 0 18px}
-.svc-top p{color:var(--ink2);font-size:1.1rem}
-.svc-top p .zh{display:block;font-size:.98rem;margin-top:4px}
-.jump{position:sticky;top:86px;z-index:20;display:flex;gap:10px;flex-wrap:wrap;margin-bottom:60px;padding:8px;background:rgba(236,227,210,.92);backdrop-filter:blur(10px);border-radius:999px;width:max-content;max-width:100%}
-.jump a{padding:11px 20px;border-radius:999px;font-weight:600;font-size:.92rem;transition:background .3s,color .3s}
-.jump a small{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;background:var(--orange);color:#fff;font-size:.72rem;margin-left:6px}
-.jump a:hover,.jump a.on{background:var(--ink);color:var(--cream)}
-.group{margin-bottom:90px;scroll-margin-top:150px}
-.g-head{display:flex;gap:26px;align-items:flex-start;padding-bottom:26px;margin-bottom:28px;border-bottom:1.5px solid var(--ink)}
-.g-no{font-family:'Plus Jakarta Sans';font-weight:800;font-size:clamp(3rem,6vw,5rem);line-height:.85;color:var(--orange);letter-spacing:-.04em}
-.g-head h3{font-family:'Plus Jakarta Sans';font-size:clamp(1.7rem,3.2vw,2.6rem);letter-spacing:-.02em;line-height:1.1}
-.g-head h3 .zh{font-size:.55em;color:var(--ink2);font-weight:500;margin-left:8px;letter-spacing:0}
-.g-head p{color:var(--ink2);margin-top:8px;max-width:620px}
-.g-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.svc-card{position:relative;background:var(--white);border-radius:32px;padding:34px;display:flex;flex-direction:column;overflow:hidden;transition:transform .4s cubic-bezier(.2,.8,.2,1),background .4s,color .4s,box-shadow .4s}
-.svc-card::after{content:"";position:absolute;right:-70px;bottom:-70px;width:200px;height:200px;border-radius:50%;background:var(--orange);opacity:0;transform:scale(.4);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
-.svc-card:hover{transform:translateY(-8px);background:var(--ink);color:var(--cream);box-shadow:0 30px 60px -30px rgba(20,33,61,.6)}
-.svc-card:hover::after{opacity:.16;transform:scale(1)}
-.svc-card.wide{grid-column:1/-1}
-.sc-img{margin:-34px -34px 26px;aspect-ratio:16/9;background:#f4e9d8;overflow:hidden}
-.sc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
-.svc-card:hover .sc-img img{transform:scale(1.06)}
-@media (min-width:1001px){
-.svc-card.wide{display:grid;grid-template-columns:1.15fr 1fr;column-gap:44px;align-content:center}
-.svc-card.wide > *:not(.sc-img){grid-column:2}
-.svc-card.wide .sc-img{grid-column:1;grid-row:1/span 8;margin:-34px 0 -34px -34px;aspect-ratio:auto;min-height:420px}
+/* 4. why */
+.why{padding:110px 0 40px}
+.why h2{font-size:clamp(36px,4.4vw,56px);margin-bottom:34px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.why-grid div{background:var(--mist);border-radius:22px;padding:26px 22px}
+.why-grid b{display:block;font:500 34px/1.05 var(--display);color:var(--navy);margin-bottom:8px}
+.why-grid span{color:var(--ink-2);font-size:15.5px}
+
+/* 5. how it works: pinned steps */
+.how{padding:100px 0 120px}
+.fx .how{height:calc(100svh - var(--hh) - var(--mzbar,0px));padding:0;display:flex;align-items:center}
+.how .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.how h2{font-size:clamp(36px,4.4vw,56px);margin-bottom:12px}
+.how .side p{color:var(--ink-2)}
+.track-line{position:relative;display:grid;gap:14px;padding-left:30px}
+.track-line::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:3px;background:var(--line);border-radius:3px}
+.track-line .fill{position:absolute;left:9px;top:10px;width:3px;height:calc(100% - 20px);background:var(--gold);border-radius:3px;transform-origin:50% 0;transform:scaleY(0)}
+.no-fx .track-line .fill,.reduce .track-line .fill{transform:scaleY(1)}
+.hs{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:20px 22px;transition:border-color .3s,box-shadow .3s}
+.hs::before{content:"";position:absolute;left:-28px;top:26px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--line);transition:border-color .3s,background .3s}
+.hs.on{border-color:var(--gold);box-shadow:0 18px 34px -24px rgba(19,35,63,.5)}
+.hs.on::before{border-color:var(--gold);background:var(--gold)}
+.hs small{font-weight:700;color:var(--green);font-size:13px}
+.hs h3{font-size:26px;margin:2px 0 4px}
+.hs p{color:var(--ink-2);font-size:15.5px}
+
+/* 6. contact with a liquid edge */
+.wave{display:block;width:100%;height:100px;background:var(--paper)}
+.wave path{fill:var(--navy)}
+.contact{position:relative;background:var(--navy);color:#fff;padding:70px 0 40px;overflow:hidden}
+#coins2{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.c-row{position:relative;display:grid;grid-template-columns:1.2fr auto;gap:30px;align-items:center;padding-bottom:50px;border-bottom:1px solid rgba(255,255,255,.15)}
+.contact h2{font-size:clamp(42px,6vw,84px);color:#fff;margin-bottom:12px}
+.contact .c-row p{color:#c9d3e3;font-size:18px}
+.contact .ctas{justify-content:flex-end}
+.foot{position:relative;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding:24px 0 10px;font-size:14px;color:#aab6ca}
+.foot a{color:var(--gold-2)}
+.disc-note{position:relative;font-size:12.5px;color:#8a97ad;max-width:none}
+.wa{position:fixed;right:20px;bottom:20px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .hero-in{grid-template-columns:1fr;align-content:center;gap:0}
+  .hero h1{font-size:clamp(42px,10vw,64px)}
+  .visual{width:min(78vw,380px);justify-self:end;margin-top:-10px}
+  .chip{font-size:12.5px;padding:8px 12px}.yrs{width:84px;height:84px}.yrs b{font-size:30px}
+  .about .wrap,.how .wrap{grid-template-columns:1fr;gap:40px}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .fx .how{height:auto;padding:90px 0}
+  .c-row{grid-template-columns:1fr}.contact .ctas{justify-content:flex-start}
 }
-.sc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
-.svc-card .ic{width:64px;height:64px;border-radius:20px;background:var(--orange);display:grid;place-items:center;transition:transform .4s}
-.svc-card:hover .ic{transform:rotate(-8deg) scale(1.06)}
-.svc-card .ic svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.idx{font-family:'Plus Jakarta Sans';font-weight:700;font-size:.9rem;color:var(--ink2);border:1.5px solid currentColor;border-radius:999px;padding:4px 12px;transition:color .4s}
-.svc-card:hover .idx{color:var(--orange2)}
-.stat{display:flex;align-items:baseline;gap:10px;margin:-6px 0 10px}
-.stat b{display:block;font-family:'Plus Jakarta Sans';font-size:2.2rem;font-weight:800;line-height:1;color:var(--orange)}
-.stat span{font-size:.75rem;color:var(--ink2);text-transform:uppercase;letter-spacing:.08em;transition:color .4s}
-.svc-card:hover .stat span{color:rgba(246,241,231,.65)}
-.svc-card h4{font-family:'Plus Jakarta Sans';font-size:1.75rem;letter-spacing:-.02em;line-height:1.15}
-.sz{color:var(--orange);font-weight:500;margin:4px 0 12px}
-.svc-card p{color:var(--ink2);font-size:1rem;margin-bottom:20px;transition:color .4s}
-.svc-card:hover p{color:rgba(246,241,231,.75)}
-.pills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;flex:1;align-content:flex-start}
-.pills li{font-size:.84rem;font-weight:500;padding:7px 14px;border-radius:999px;background:var(--cream);transition:background .4s,color .4s}
-.pills li::before{content:"✓ ";color:var(--orange);font-weight:700}
-.svc-card:hover .pills li{background:rgba(246,241,231,.1);color:var(--cream)}
-.sc-btns{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
-.sc-btns a{padding:11px 20px;border-radius:999px;font-weight:600;font-size:.9rem;transition:transform .3s,background .3s,color .3s}
-.b-wa{background:#25d366;color:#fff}
-.b-wa::before{content:"💬 "}
-.b-form{border:1.5px solid currentColor}
-.sc-btns a:hover{transform:translateY(-2px)}
-
-/* compact why + how */
-.mini{padding:30px 0 70px}
-.mini-row{display:flex;align-items:center;gap:30px;padding:22px 0;border-top:1px solid rgba(20,33,61,.15);flex-wrap:wrap}
-.mini-row:last-child{border-bottom:1px solid rgba(20,33,61,.15)}
-.mini-title{font-family:'Plus Jakarta Sans';font-weight:700;font-size:1.05rem;min-width:170px}
-.mini-title .zh{display:block;font-size:.8rem;font-weight:400;color:var(--ink2)}
-.why-list,.how-list{list-style:none;display:flex;gap:12px 30px;flex-wrap:wrap;flex:1;font-size:.93rem;color:var(--ink2)}
-.why-list li::before{content:"✓";color:var(--orange);font-weight:800;margin-right:8px}
-.why-list b{color:var(--ink)}
-.how-list li{display:flex;align-items:center;gap:8px}
-.how-list i{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font-size:.75rem;font-weight:700}
-.how-list li+li::before{content:"→";color:var(--orange);margin-right:14px}
-
-/* compact contact */
-.contact{background:var(--ink);color:var(--cream);border-radius:36px 36px 0 0;padding:46px 0 30px}
-.c-row{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.contact h2{font-family:'Plus Jakarta Sans';font-size:clamp(1.4rem,2.6vw,1.9rem);letter-spacing:-.02em}
-.contact h2 .zh{font-size:.6em;color:var(--orange2);font-weight:500;margin-left:6px}
-.contact p{color:rgba(246,241,231,.7);margin-top:4px}
-.contact p b{color:var(--cream)}
-.btn-o{background:var(--orange);color:var(--ink)}
-.btn-o:hover{background:var(--cream);transform:translateY(-3px)}
-.btn-o .arr{background:var(--ink)}
-.btn-c{border:1.5px solid rgba(246,241,231,.6);color:var(--cream)}
-.btn-c:hover{background:var(--cream);color:var(--ink)}
-.foot{margin-top:34px;padding-top:20px;border-top:1px solid rgba(246,241,231,.15);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.85rem;color:rgba(246,241,231,.6)}
-.foot .soc{display:flex;gap:18px}
-.foot .soc a:hover{color:var(--orange)}
-.disc-note{font-size:.76rem;color:rgba(246,241,231,.45);margin-top:14px;max-width:820px}
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);transition:transform .3s}
-.wa:hover{transform:scale(1.08)}
-.wa svg{width:32px;height:32px;fill:#fff}
-/* reveal */
-.rv{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
-.rv.l{transform:translateX(-60px)}.rv.r{transform:translateX(60px)}
-.rv.in{opacity:1;transform:none}
-
-@media (max-width:1000px){
-  .g-grid{gap:16px}
-  .hero-grid,.about{grid-template-columns:1fr}
-  .visual{max-width:460px;margin:0 auto;width:100%}
-  .nav ul{position:fixed;inset:78px 0 auto;flex-direction:column;gap:0;background:var(--cream);display:none;box-shadow:0 10px 20px -10px rgba(20,33,61,.2)}
-  .nav ul.open{display:flex}.nav ul a{display:block;padding:16px 4%}
-  .burger{display:block}
-  .nav .btn{display:none}
-}
-@media (max-width:600px){
-  section{padding:76px 0}
-  .g-grid{grid-template-columns:1fr}
-  .svc-card{padding:26px;border-radius:26px}
-  .svc-card h4{font-size:1.45rem}
-  .sc-img{margin:-26px -26px 22px}
-  .svc-card.wide .sc-img{aspect-ratio:16/9;height:auto}
-  .jump{top:80px;flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;margin-bottom:40px}
-  .jump::-webkit-scrollbar{display:none}
-  .jump a{padding:9px 14px;font-size:.84rem;white-space:nowrap;flex:none}
-  .g-head h3 .zh{display:block;margin:4px 0 0}
-  .g-head{gap:16px}
-  .how-list li+li::before{display:none}
-}
-@media (prefers-reduced-motion:reduce){
-  *{animation:none!important;transition:none!important}
-  .rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}
+@media (max-width:640px){
+  body{font-size:16px}
+  :root{--hh:64px}
+  .brand{font-size:14px}.brand i{width:32px;height:32px;font-size:18px}
+  .nav{gap:10px}.nav .btn{display:none}
+  .lang button{padding:7px 9px}
+  .hero .lead{font-size:17px;margin-bottom:20px}
+  .visual{width:min(70vw,300px)}
+  .chip.c2{display:none}
+  .about,.why{padding:80px 0 30px}
+  .why-grid{grid-template-columns:1fr}
+  .wave{height:60px}
 }
 </style>
 </head>
 <body>
 
-<header id="hd">
+<header id="hdr">
   <div class="wrap nav">
-    <a href="#" class="brand"><i>B</i>Banking &amp; Financial Advisor</a>
-    <ul id="menu">
-      <li><a href="#about">About</a></li>
-      <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
+    <a href="#top" class="brand"><i>B</i><span>Banking &amp; Financial Advisor</span></a>
+    <ul class="menu" id="menu">
+      <li><a href="#about" data-en="About" data-ms="Tentang" data-zh="关于"></a></li>
+      <li><a href="#services" data-en="Services" data-ms="Perkhidmatan" data-zh="服务"></a></li>
+      <li><a href="#how" data-en="How it works" data-ms="Cara kerja" data-zh="流程"></a></li>
+      <li><a href="#contact" data-en="Contact" data-ms="Hubungi" data-zh="联系"></a></li>
     </ul>
-    <a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20a%20free%20financial%20consultation" target="_blank" rel="noopener" class="btn btn-ink" style="padding:11px 20px;font-size:.9rem">WhatsApp Us</a>
-    <button class="burger" aria-label="Menu" onclick="menu.classList.toggle('open')">☰</button>
+    <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="ms">BM</button><button data-l="zh">中文</button></div>
+    <a class="btn btn-gold wa-link" href="#" target="_blank" rel="noopener" data-en="WhatsApp us" data-ms="WhatsApp kami" data-zh="WhatsApp 我们"></a>
   </div>
 </header>
 
-<main>
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="label">Banking &amp; finance · Malaysia · 银行与理财顾问</div>
-      <h1 class="display">
-        <span class="ln"><span>A trusted hand</span></span>
-        <span class="ln"><span>for every</span></span>
-        <span class="ln"><span><em>ringgit</em> decision</span></span>
-      </h1>
-      <p class="lead">Loans, investments and everyday banking, explained simply. We handle the complicated paperwork and bank negotiations for you.
-        <span class="zh">贷款、投资与日常银行业务，我们为您处理繁琐文件与银行沟通。</span></p>
+<main id="top">
+<section class="hero" id="hero">
+  <canvas id="coins" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <h1 class="kt" id="heroH" data-en="A trusted hand for every ringgit decision." data-ms="Tangan yang dipercayai untuk setiap keputusan ringgit." data-zh="每一个理财决定，都有可靠的帮手。"></h1>
+      <p class="lead" data-en="Loans, investments and everyday banking, explained simply. We handle the complicated paperwork and bank negotiations for you." data-ms="Pinjaman, pelaburan dan urusan bank harian, diterangkan dengan mudah. Kami uruskan dokumen yang rumit dan rundingan dengan bank untuk anda." data-zh="贷款、投资与日常银行业务，简单说明白。繁琐文件与银行沟通，由我们为您处理。"></p>
       <div class="ctas">
-        <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-ink">Get a free consultation <span class="arr">↗</span></a>
-        <a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20banking%20services" target="_blank" rel="noopener" class="btn btn-line">WhatsApp 014-655 1155</a>
+        <a class="btn btn-gold" href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" data-en="Get a free consultation" data-ms="Dapatkan konsultasi percuma" data-zh="免费咨询"></a>
+        <a class="btn btn-ghost wa-link" href="#" target="_blank" rel="noopener">WhatsApp 014-655 1155</a>
       </div>
     </div>
-    <div class="visual" aria-hidden="true">
-      <div class="disc"></div>
-      <img src="assets/advisor.webp" alt="">
-      <div class="chip c1"><b></b>Mortgage Loan</div>
-      <div class="chip c2"><b></b>SME Loan</div>
-      <div class="chip c3"><b></b>PRS &amp; Unit Trust</div>
-      <svg class="badge" viewBox="0 0 128 128"><defs><path id="cp" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#cp">20 years · banking · finance · advice ·</textPath></text></svg>
-      <div class="badge-c">20</div>
+    <div class="visual" id="visual">
+      <svg class="blob" viewBox="-100 -100 200 200" aria-hidden="true"><path id="blobPath"/></svg>
+      <img class="adv" id="adv" src="assets/advisor.webp" alt="Your financial advisor" width="1000" height="637">
+      <div class="chip c1" data-speed="-1"><b></b><span data-en="Mortgage loan" data-ms="Pinjaman perumahan" data-zh="房屋贷款"></span></div>
+      <div class="chip c2" data-speed="1.4"><b></b><span data-en="SME loan" data-ms="Pinjaman PKS" data-zh="中小企业贷款"></span></div>
+      <div class="chip c3" data-speed="-.6"><b></b><span data-en="PRS &amp; unit trust" data-ms="PRS &amp; unit amanah" data-zh="PRS 与单位信托"></span></div>
+      <div class="yrs" id="yrs"><div><b>20</b><small data-en="years" data-ms="tahun" data-zh="年经验"></small></div></div>
     </div>
   </div>
+  <div class="vault" id="vault" aria-hidden="true"><i class="ring" id="ring"></i><div><h2 class="kt" id="vaultH" data-en="20 years of banking." data-ms="20 tahun dalam perbankan." data-zh="20 年银行经验。"></h2><p data-en="Now on your side of the table." data-ms="Kini di pihak anda." data-zh="现在，站在您这一边。"></p></div></div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="t">
-  <span>Mortgage Loan</span><span>SME Loan</span><span>Refinancing</span><span>Hire Purchase</span><span>Fixed Deposit</span><span>Unit Trust</span><span>PRS</span><span>Gold Account</span>
-  <span>Mortgage Loan</span><span>SME Loan</span><span>Refinancing</span><span>Hire Purchase</span><span>Fixed Deposit</span><span>Unit Trust</span><span>PRS</span><span>Gold Account</span>
-</div></div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="wrap about">
-    <div class="big20 rv l">20<small>years in Malaysian banking · 20年银行经验</small></div>
-    <div class="rv r">
-      <div class="label">About us · 关于我们</div>
-      <h2 class="display">Banking made simple, advice made personal</h2>
-      <p>With 20 years of experience in Malaysian banking and finance, we help individuals and business owners with loans, investment advice and everyday banking.</p>
-      <p class="zh">凭借20年马来西亚银行与金融经验，我们为个人及企业主提供贷款、投资建议与日常银行服务。</p>
-      <div class="quote">“We handle the complicated paperwork and bank negotiations for you.”</div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICES -->
-<section id="services" class="svc">
+<section class="about" id="about">
   <div class="wrap">
-    <div class="svc-top">
-      <div class="label rv">Our services · 服务项目</div>
-      <h2 class="display rv">13 services.<br>One advisor who handles it all.</h2>
-      <p class="rv">From your first home loan to your retirement plan, pick a service below and WhatsApp us for free advice. <span class="zh">从房贷到退休规划，一站式为您服务。</span></p>
+    <div class="growth" id="growth">
+      <div class="num"><span id="yrNum">20</span><small data-en="years in Malaysian banking and finance" data-ms="tahun dalam perbankan dan kewangan Malaysia" data-zh="年马来西亚银行与金融经验"></small></div>
+      <svg viewBox="0 0 400 140" aria-hidden="true">
+        <path d="M0 130H400" stroke="#cfd6df" stroke-width="1"/>
+        <path id="gLine" d="M0 118C40 112 60 120 90 100S140 96 170 82 220 88 250 62 300 58 330 40 370 22 400 10" fill="none" stroke="#1f6b52" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="0"/>
+        <circle id="gDot" cx="400" cy="10" r="7" fill="#c8a24a"/>
+      </svg>
     </div>
-    <nav class="jump" aria-label="Service groups"><a href="#loans">Loans &amp; Financing <small>4</small></a><a href="#accounts">Accounts &amp; Deposits <small>4</small></a><a href="#invest">Investment &amp; Protection <small>5</small></a></nav>
-
-    <div class="group" id="loans">
-      <div class="g-head rv"><span class="g-no">01</span><div><h3>Loans &amp; Financing <span class="zh">贷款与融资</span></h3><p>Fund your home, business or next big purchase, with the bank paperwork handled for you.</p></div></div>
-      <div class="g-grid">
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/mortgage.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div><span class="idx">01</span></div>
-          <div class="stat"><b>35</b><span>years max tenure</span></div>
-          <h4>Mortgage Loan</h4><div class="zh sz">房屋贷款</div>
-          <p>Residential or commercial property financing, with fixed or floating rates.</p>
-          <ul class="pills"><li>Residential &amp; commercial</li><li>Fixed or floating rate</li><li>Tenure up to 35 years</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Mortgage%20Loan" target="_blank" rel="noopener">WhatsApp us</a><a class="b-form" href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener">Enquiry form</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/sme-loan.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2"/><path d="M3 13h18"/></svg></div><span class="idx">02</span></div>
-          
-          <h4>SME Loan</h4><div class="zh sz">中小企业贷款</div>
-          <p>Funding for working capital, business expansion or new equipment.</p>
-          <ul class="pills"><li>Working capital</li><li>Expansion &amp; equipment</li><li>Lump sum or revolving credit</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20SME%20Loan" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/refinancing.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 11-3-6.7"/><path d="M21 3v6h-6"/></svg></div><span class="idx">03</span></div>
-          
-          <h4>Refinancing</h4><div class="zh sz">再融资</div>
-          <p>Replace your existing loan for better terms, or cash out from your property equity.</p>
-          <ul class="pills"><li>Better loan terms</li><li>Cash out property equity</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Refinancing" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/hire-purchase.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/><path d="M7 11l2-4h6l2 4"/></svg></div><span class="idx">04</span></div>
-          
-          <h4>Hire Purchase</h4><div class="zh sz">分期付款</div>
-          <p>Financing for vehicles, machinery or heavy equipment.</p>
-          <ul class="pills"><li>Vehicles &amp; machinery</li><li>Heavy equipment</li><li>Fixed monthly payments</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Hire%20Purchase" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-      </div>
+    <div class="reveal">
+      <h2 data-en="Banking made simple, advice made personal" data-ms="Perbankan dipermudah, nasihat yang peribadi" data-zh="银行业务变简单，建议更贴心"></h2>
+      <p data-en="With 20 years of experience in Malaysian banking and finance, we help individuals and business owners with loans, investment advice and everyday banking." data-ms="Dengan 20 tahun pengalaman dalam perbankan dan kewangan Malaysia, kami membantu individu dan pemilik perniagaan dengan pinjaman, nasihat pelaburan dan urusan bank harian." data-zh="凭借 20 年马来西亚银行与金融经验，我们为个人及企业主提供贷款、投资建议与日常银行服务。"></p>
+      <div class="quote" data-en="“We handle the complicated paperwork and bank negotiations for you.”" data-ms="“Kami uruskan dokumen yang rumit dan rundingan dengan bank untuk anda.”" data-zh="“繁琐文件与银行沟通，由我们为您处理。”"></div>
     </div>
-
-    <div class="group" id="accounts">
-      <div class="g-head rv"><span class="g-no">02</span><div><h3>Accounts &amp; Deposits <span class="zh">户口与存款</span></h3><p>The right accounts for saving, spending and moving money, for you or your business.</p></div></div>
-      <div class="g-grid">
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/savings.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M19 8c0-2-2-4-7-4S4 6 4 9c0 2 1 3 2 4v5h3v-2h4v2h3v-3c2-1 3-2 3-4h2V9z"/><circle cx="15" cy="9" r=".5"/></svg></div><span class="idx">05</span></div>
-          
-          <h4>Savings Account</h4><div class="zh sz">储蓄户口</div>
-          <p>A basic deposit account that keeps your money safe while earning modest interest.</p>
-          <ul class="pills"><li>Earns interest</li><li>Everyday savings</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Savings%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/current-account.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><span class="idx">06</span></div>
-          
-          <h4>Current Account</h4><div class="zh sz">往来户口</div>
-          <p>A transactional account built for frequent payments and business use.</p>
-          <ul class="pills"><li>Chequebook</li><li>Overdraft (subject to approval)</li><li>No daily transaction limit</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Current%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/foreign-currency.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><span class="idx">07</span></div>
-          
-          <h4>Foreign Currency Account</h4><div class="zh sz">外币户口</div>
-          <p>Hold major currencies and send money across borders.</p>
-          <ul class="pills"><li>USD · EUR · GBP</li><li>Cross-border transfers</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Foreign%20Currency%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/fixed-deposit.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg></div><span class="idx">08</span></div>
-          <div class="stat"><b>1m–5y</b><span>deposit terms</span></div>
-          <h4>Fixed Deposit</h4><div class="zh sz">定期存款</div>
-          <p>Lock in your interest for a fixed term.</p>
-          <ul class="pills"><li>Locked-in interest</li><li>Flexible terms</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Fixed%20Deposit" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-      </div>
-    </div>
-
-    <div class="group" id="invest">
-      <div class="g-head rv"><span class="g-no">03</span><div><h3>Investment &amp; Protection <span class="zh">投资与保障</span></h3><p>Grow your wealth, plan for retirement and protect your family.</p></div></div>
-      <div class="g-grid">
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/gold.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 18l3-8h10l3 8z"/><path d="M8 10l2-5h4l2 5"/></svg></div><span class="idx">09</span></div>
-          
-          <h4>Gold Investment Account</h4><div class="zh sz">黄金投资户口</div>
-          <p>Buy, sell and hold gold digitally at daily prices.</p>
-          <ul class="pills"><li>Daily gold price</li><li>Convert to physical gold</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Gold%20Investment%20Account" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/unit-trust.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 16l4-5 3 3 5-7"/><path d="M15 7h3v3"/></svg></div><span class="idx">10</span></div>
-          
-          <h4>Unit Trust Investment</h4><div class="zh sz">单位信托投资</div>
-          <p>Pooled funds managed by professionals.</p>
-          <ul class="pills"><li>Professionally managed</li><li>Buy or sell any business day</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Unit%20Trust%20Investment" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/prs.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span class="idx">11</span></div>
-          
-          <h4>PRS</h4><div class="zh sz">私人退休计划</div>
-          <p>Private Retirement Scheme: voluntary savings for your retirement.</p>
-          <ul class="pills"><li>Conservative to growth funds</li><li>Tax incentives</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20PRS" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rvNone">
-          <figure class="sc-img"><img src="assets/services/bancassurance.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><span class="idx">12</span></div>
-          
-          <h4>Bancassurance</h4><div class="zh sz">银行保险</div>
-          <p>Insurance through the bank, with premiums deducted automatically.</p>
-          <ul class="pills"><li>Life · Medical</li><li>Investment-linked</li><li>Auto premium deduction</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Bancassurance" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-        <article class="svc-card rv wide">
-          <figure class="sc-img"><img src="assets/services/credit-card.webp" alt="" loading="lazy" onerror="this.parentElement.remove()"></figure>
-          <div class="sc-top"><div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h2"/></svg></div><span class="idx">13</span></div>
-          <div class="stat"><b>50</b><span>days interest-free</span></div>
-          <h4>Credit Card</h4><div class="zh sz">信用卡</div>
-          <p>Spend smarter with rewards and lifestyle privileges.</p>
-          <ul class="pills"><li>Rewards points</li><li>Dining &amp; travel perks</li></ul>
-          <div class="sc-btns"><a class="b-wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Credit%20Card" target="_blank" rel="noopener">WhatsApp us</a></div>
-        </article>
-
-      </div>
-    </div>
-
   </div>
 </section>
 
-<!-- WHY + HOW (compact) -->
-<section class="mini" id="why">
-  <div class="wrap">
-    <div class="mini-row rv">
-      <div class="mini-title">Why choose us<span class="zh">为何选择我们</span></div>
-      <ul class="why-list">
-        <li><b>20 years</b> in Malaysian banking</li>
-        <li><b>We handle</b> paperwork &amp; bank negotiations</li>
-        <li><b>Tailored</b> expert advice</li>
-        <li><b>Nationwide</b> · English &amp; 中文</li>
-      </ul>
+<section class="svc" id="services">
+  <div class="swrap" id="swrap">
+    <div class="wrap svc-head">
+      <h2 data-en="13 services. One advisor who handles it all." data-ms="13 perkhidmatan. Seorang penasihat untuk semuanya." data-zh="13 项服务，一位顾问全包办。"></h2>
+      <p data-en="From your first home loan to your retirement plan. Pick a service and WhatsApp us for free advice." data-ms="Dari pinjaman rumah pertama hingga pelan persaraan. Pilih perkhidmatan dan WhatsApp kami untuk nasihat percuma." data-zh="从第一笔房贷到退休规划，选好服务，WhatsApp 我们免费咨询。"></p>
+      <div class="groups" id="groups"><span data-g="0" data-en="Loans &amp; financing" data-ms="Pinjaman &amp; pembiayaan" data-zh="贷款与融资"></span><span data-g="1" data-en="Accounts &amp; deposits" data-ms="Akaun &amp; simpanan" data-zh="户口与存款"></span><span data-g="2" data-en="Investment &amp; protection" data-ms="Pelaburan &amp; perlindungan" data-zh="投资与保障"></span></div>
     </div>
-    <div class="mini-row rv">
-      <div class="mini-title">How it works<span class="zh">流程</span></div>
-      <ol class="how-list">
-        <li><i>1</i>Tell us what you need</li>
-        <li><i>2</i>We review your options</li>
-        <li><i>3</i>We handle the bank</li>
-        <li><i>4</i>You decide</li>
-      </ol>
+    <div class="strack" id="strack"></div>
+    <div class="sbar"><i id="sbar"></i></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <h2 class="reveal" data-en="Why people come to us" data-ms="Kenapa orang datang kepada kami" data-zh="为何选择我们"></h2>
+    <div class="why-grid" id="whyGrid">
+      <div><b data-en="20 years" data-ms="20 tahun" data-zh="20 年"></b><span data-en="in Malaysian banking" data-ms="dalam perbankan Malaysia" data-zh="马来西亚银行经验"></span></div>
+      <div><b data-en="We handle it" data-ms="Kami uruskan" data-zh="我们处理"></b><span data-en="the paperwork and bank negotiations" data-ms="dokumen dan rundingan dengan bank" data-zh="文件与银行沟通"></span></div>
+      <div><b data-en="Tailored" data-ms="Khusus" data-zh="量身定制"></b><span data-en="advice for your situation" data-ms="nasihat ikut keadaan anda" data-zh="按您的情况给建议"></span></div>
+      <div><b data-en="Nationwide" data-ms="Seluruh negara" data-zh="全国服务"></b><span data-en="in English, BM and Chinese" data-ms="dalam Bahasa Inggeris, BM dan Cina" data-zh="英文、马来文、中文"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="side reveal">
+      <h2 data-en="How it works" data-ms="Cara ia berfungsi" data-zh="服务流程"></h2>
+      <p data-en="Four steps, and you stay in control the whole way." data-ms="Empat langkah, dan anda tetap membuat keputusan." data-zh="四个步骤，每一步由您做主。"></p>
+    </div>
+    <div class="track-line" id="howLine"><i class="fill" id="howFill"></i>
+      <div class="hs on"><small data-en="Step 1" data-ms="Langkah 1" data-zh="第 1 步"></small><h3 data-en="Tell us what you need" data-ms="Beritahu keperluan anda" data-zh="告诉我们您的需要"></h3><p data-en="A short WhatsApp chat or the enquiry form is enough to start." data-ms="Mula dengan WhatsApp ringkas atau borang pertanyaan." data-zh="一段简短的 WhatsApp 对话或填写表格即可开始。"></p></div>
+      <div class="hs"><small data-en="Step 2" data-ms="Langkah 2" data-zh="第 2 步"></small><h3 data-en="We review your options" data-ms="Kami semak pilihan anda" data-zh="我们分析您的选择"></h3><p data-en="We compare banks and products and explain them in plain words." data-ms="Kami bandingkan bank dan produk, dan terangkan dengan mudah." data-zh="比较各银行与产品，用简单的话说清楚。"></p></div>
+      <div class="hs"><small data-en="Step 3" data-ms="Langkah 3" data-zh="第 3 步"></small><h3 data-en="We handle the bank" data-ms="Kami uruskan bank" data-zh="我们对接银行"></h3><p data-en="Forms, documents and follow-ups with the bank are on us." data-ms="Borang, dokumen dan susulan dengan bank, kami uruskan." data-zh="表格、文件与银行跟进，交给我们。"></p></div>
+      <div class="hs"><small data-en="Step 4" data-ms="Langkah 4" data-zh="第 4 步"></small><h3 data-en="You decide" data-ms="Anda buat keputusan" data-zh="由您决定"></h3><p data-en="No pressure. You choose what is right for you." data-ms="Tiada tekanan. Anda pilih yang sesuai." data-zh="没有压力，选择最适合您的方案。"></p></div>
     </div>
   </div>
 </section>
 </main>
 
-<!-- CONTACT (compact) -->
+<svg class="wave" id="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path id="wavePath"/></svg>
 <footer class="contact" id="contact">
+  <canvas id="coins2" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="c-row">
       <div>
-        <h2>Free consultation, no obligation. <span class="zh">免费咨询</span></h2>
-        <p>WhatsApp <b>014-655 1155</b> or send us the enquiry form.</p>
+        <h2 class="kt" id="contactH" data-en="Free consultation, no obligation." data-ms="Konsultasi percuma, tanpa obligasi." data-zh="免费咨询，没有任何义务。"></h2>
+        <p data-en="WhatsApp 014-655 1155 or send us the enquiry form." data-ms="WhatsApp 014-655 1155 atau hantar borang pertanyaan." data-zh="WhatsApp 014-655 1155，或填写咨询表格。"></p>
       </div>
       <div class="ctas">
-        <a href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20book%20a%20consultation" target="_blank" rel="noopener" class="btn btn-o">WhatsApp us <span class="arr">↗</span></a>
-        <a href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" class="btn btn-c">Enquiry form</a>
+        <a class="btn btn-gold wa-link" href="#" target="_blank" rel="noopener" data-en="WhatsApp us" data-ms="WhatsApp kami" data-zh="WhatsApp 我们"></a>
+        <a class="btn btn-ghost" href="https://forms.gle/EAPuwpdDErAWe2VP7" target="_blank" rel="noopener" data-en="Enquiry form" data-ms="Borang pertanyaan" data-zh="咨询表格"></a>
       </div>
     </div>
-    <div class="foot">
-      <div>© <span id="yr">2026</span> Banking &amp; Financial Advisor · Website by <a href="https://midzone.lifestyle/" target="_blank" rel="noopener" style="color:var(--orange2)">Midzone Lifestyle</a></div>
-      <div class="soc"><a href="#" aria-label="Facebook">Facebook</a><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="X / Twitter">Twitter</a></div>
-    </div>
-    <p class="disc-note">Information on this page is for general reference only and is not financial advice. All loans, credit facilities and products are subject to the respective bank's approval, terms and conditions. Investments carry risk; past performance does not guarantee future returns.</p>
+    <div class="foot"><div>© <span id="yr">2026</span> Banking &amp; Financial Advisor. <span data-en="Website by" data-ms="Laman web oleh" data-zh="网站制作："></span> <a href="https://midzone.lifestyle/" target="_blank" rel="noopener">Midzone Lifestyle</a></div></div>
+    <p class="disc-note" data-en="Information on this page is for general reference only and is not financial advice. All loans, credit facilities and products are subject to the respective bank's approval, terms and conditions. Investments carry risk; past performance does not guarantee future returns." data-ms="Maklumat di halaman ini untuk rujukan umum sahaja dan bukan nasihat kewangan. Semua pinjaman, kemudahan kredit dan produk tertakluk kepada kelulusan, terma dan syarat bank masing-masing. Pelaburan mempunyai risiko; prestasi lalu tidak menjamin pulangan masa depan." data-zh="本页资料仅供一般参考，并非理财建议。所有贷款、信贷及产品须经相关银行批准，并受其条款约束。投资涉及风险，过往表现不代表未来回报。"></p>
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/60146551155?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20your%20services" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.4 16 26.4zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.2 1.4 3.4 2.4 3.6 5.8 5c.8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<a class="wa wa-link" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="fx-kit.js?v=1"></script>
+<script src="site.js?v=1"></script>
 <script>
-const hd=document.getElementById('hd'),menu=document.getElementById('menu');
-addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>30),{passive:true});
-menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
-document.getElementById('yr').textContent=new Date().getFullYear();
-// highlight current group in jump bar
-const jl=[...document.querySelectorAll('.jump a')];
-const go=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)jl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -55% 0px'});
-document.querySelectorAll('.group').forEach(g=>go.observe(g));
-// reveal
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
-  const sib=[...e.target.parentElement.children].filter(c=>c.classList.contains('rv'));
-  e.target.style.transitionDelay=(Math.max(sib.indexOf(e.target),0)%4)*.1+'s';
-  e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.15});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+/* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
+window.MZ_DEMO = {
+  api: ["https://go.midzone.lifestyle/api/public/demo", "https://midzone-backoffice.pages.dev/api/public/demo"],
+  brands: ["Banking & Financial Advisor"],
+  logoText: "header .brand span",
+  footerInfo: ".contact .c-row > div:first-child",
+  barFixed: true,
+  langButtons: '.lang button[data-l="{l}"]'
+};
 </script>
+<script src="personalize.js?v=5"></script>
 </body>
 </html>
