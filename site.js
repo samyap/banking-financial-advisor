@@ -1,6 +1,6 @@
 /* Banking & Financial Advisor: services, languages and scroll effects (uses fx-kit.js). */
 const { FX, $, $$ } = MZFX;
-const WA = '60146551155', FORM = 'https://forms.gle/EAPuwpdDErAWe2VP7';
+const WA = '601137500551', FORM = 'https://forms.gle/EAPuwpdDErAWe2VP7';
 const L3 = (en, ms, zh) => ({ en, ms, zh });
 const S = [ // g: 0 loans, 1 accounts, 2 investment
   { g: 0, img: 'mortgage', n: L3('Mortgage loan', 'Pinjaman perumahan', '房屋贷款'), st: L3('Up to 35 years tenure', 'Tempoh sehingga 35 tahun', '最长 35 年贷款期'),
